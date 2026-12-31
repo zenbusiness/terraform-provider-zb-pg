@@ -227,6 +227,7 @@ func Provider() *schema.Provider {
 		},
 
 		ResourcesMap: map[string]*schema.Resource{
+			"postgresql_alter_role":                resourcePostgreSQLAlterRole(),
 			"postgresql_database":                  resourcePostgreSQLDatabase(),
 			"postgresql_default_privileges":        resourcePostgreSQLDefaultPrivileges(),
 			"postgresql_extension":                 resourcePostgreSQLExtension(),
